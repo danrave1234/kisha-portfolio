@@ -40,6 +40,16 @@ body {
   border-radius: 2px;
 }
 
+/* iOS Safari drops position:fixed elements during momentum scrolling unless
+   they sit on their own compositing layer. Promoting the header keeps it
+   pinned. Deliberately no backdrop-filter here — older iOS needs the
+   -webkit- prefix for it and renders nothing at all without one. */
+.sticky-bar {
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
 /* Small caps label used for section markers and meta text. */
 .eyebrow {
   font-size: 0.6875rem;

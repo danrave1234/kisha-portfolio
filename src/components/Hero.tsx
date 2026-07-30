@@ -5,9 +5,9 @@ export default function Hero() {
   return (
     <section
       id="top"
-      className="relative mx-auto max-w-6xl px-5 pt-28 pb-16 sm:px-8 sm:pt-36 lg:px-12 lg:pt-44 lg:pb-28"
+      className="relative mx-auto max-w-6xl px-5 pt-24 pb-12 sm:px-8 sm:pt-28 lg:px-12 lg:pb-16"
     >
-      <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+      <div className="grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
         <div>
           <p
             className="on-load eyebrow"
@@ -19,7 +19,7 @@ export default function Hero() {
           </p>
 
           <h1
-            className="on-load mt-6 font-display text-[clamp(2.75rem,10vw,5.5rem)] font-light leading-[0.95] tracking-[-0.02em] text-ink"
+            className="on-load mt-5 font-display text-[clamp(2.6rem,7.5vw,5rem)] font-light leading-[0.95] tracking-[-0.02em] text-ink"
             style={{ "--load-delay": "160ms" } as React.CSSProperties}
           >
             Kisha Mae
@@ -28,19 +28,19 @@ export default function Hero() {
           </h1>
 
           <div
-            className="on-load mt-8 h-px w-16 bg-brass"
+            className="on-load mt-7 h-px w-16 bg-brass"
             style={{ "--load-delay": "300ms" } as React.CSSProperties}
           />
 
           <p
-            className="on-load mt-8 max-w-md text-[1.0625rem] leading-relaxed text-slate"
+            className="on-load mt-6 max-w-md text-[1.0625rem] leading-relaxed text-slate"
             style={{ "--load-delay": "380ms" } as React.CSSProperties}
           >
             {profile.tagline}
           </p>
 
           <div
-            className="on-load mt-10 flex flex-wrap items-center gap-x-4 gap-y-3"
+            className="on-load mt-8 flex flex-wrap items-center gap-x-4 gap-y-3"
             style={{ "--load-delay": "480ms" } as React.CSSProperties}
           >
             <a
@@ -65,7 +65,10 @@ export default function Hero() {
           className="on-load relative"
           style={{ "--load-delay": "260ms" } as React.CSSProperties}
         >
-          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm bg-shell">
+          {/* Ratio-locked on small screens; on laptops the height follows the
+              viewport so a short 15-inch screen doesn't get a tall image
+              pushing the whole hero down. */}
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm bg-shell lg:aspect-auto lg:h-[min(58vh,30rem)]">
             <Photo
               src={profile.heroImage.src}
               alt={profile.heroImage.alt}
@@ -81,7 +84,7 @@ export default function Hero() {
       </div>
 
       <dl
-        className="on-load mt-16 grid grid-cols-1 divide-y divide-line border-y border-line sm:grid-cols-3 sm:divide-x sm:divide-y-0 lg:mt-24"
+        className="on-load mt-12 grid grid-cols-1 divide-y divide-line border-y border-line sm:grid-cols-3 sm:divide-x sm:divide-y-0 lg:mt-14"
         style={{ "--load-delay": "600ms" } as React.CSSProperties}
       >
         {profile.marks.map((mark) => (

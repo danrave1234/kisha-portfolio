@@ -6,7 +6,7 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="scroll-mt-24 bg-shell/50 py-20 sm:py-28"
+      className="scroll-mt-24 bg-shell/50 py-14 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-12">
         <SectionHeading index="04" title="Skills and competencies" />
@@ -32,7 +32,7 @@ export default function Skills() {
         </div>
 
         {profile.languages.length > 0 ? (
-          <Reveal delay={120} className="mt-16">
+          <Reveal delay={120} className="mt-12">
             <h3 className="border-b border-line pb-3 text-sm font-medium text-ink">
               Languages
             </h3>

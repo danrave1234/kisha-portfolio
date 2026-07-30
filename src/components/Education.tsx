@@ -6,14 +6,14 @@ export default function Education() {
   return (
     <section
       id="education"
-      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-20 sm:px-8 sm:py-28 lg:px-12"
+      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-14 sm:px-8 sm:py-20 lg:px-12 lg:py-24"
     >
       <SectionHeading index="05" title="Education" />
 
       <div className="divide-y divide-line border-y border-line">
         {profile.education.map((item, i) => (
           <Reveal key={item.title} delay={i * 90}>
-            <div className="flex flex-col gap-1 py-8 sm:flex-row sm:items-baseline sm:gap-8">
+            <div className="flex flex-col gap-1 py-6 sm:flex-row sm:items-baseline sm:gap-8">
               <span className="eyebrow sm:w-44 sm:shrink-0">{item.period}</span>
               <div>
                 <h3 className="font-display text-2xl font-light text-ink">

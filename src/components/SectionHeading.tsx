@@ -9,7 +9,7 @@ type Props = {
 
 export default function SectionHeading({ index, title, lead }: Props) {
   return (
-    <Reveal className="mb-12 sm:mb-16">
+    <Reveal className="mb-9 sm:mb-12">
       <div className="flex items-center gap-4">
         <span className="eyebrow text-brass">{index}</span>
         <span className="h-px flex-1 bg-line" />

@@ -8,12 +8,12 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="scroll-mt-24 border-t border-line bg-shell/60 py-20 sm:py-28"
+      className="scroll-mt-24 border-t border-line bg-shell/60 py-14 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-12">
         <SectionHeading index="06" title="Let’s talk" />
 
-        <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
+        <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
           <Reveal>
             <p className="max-w-md font-display text-[clamp(1.4rem,4vw,2rem)] font-light leading-snug text-ink">
               If you&rsquo;re hiring for a front desk, I&rsquo;d be glad to hear
@@ -81,7 +81,7 @@ export default function Contact() {
 
         <Reveal
           delay={200}
-          className="mt-20 flex flex-col gap-2 border-t border-line pt-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between"
+          className="mt-14 flex flex-col gap-2 border-t border-line pt-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between"
         >
           <span>
             © {new Date().getFullYear()} {profile.name}

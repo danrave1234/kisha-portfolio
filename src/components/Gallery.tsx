@@ -42,7 +42,7 @@ export default function Gallery() {
   return (
     <section
       id="gallery"
-      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-20 sm:px-8 sm:py-28 lg:px-12"
+      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-14 sm:px-8 sm:py-20 lg:px-12 lg:py-24"
     >
       <SectionHeading
         index="03"

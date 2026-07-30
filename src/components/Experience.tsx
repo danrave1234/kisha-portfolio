@@ -6,7 +6,7 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="scroll-mt-24 bg-shell/50 py-20 sm:py-28"
+      className="scroll-mt-24 bg-shell/50 py-14 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-12">
         <SectionHeading
@@ -24,7 +24,7 @@ export default function Experience() {
 
           {profile.experience.map((job, i) => (
             <Reveal key={job.org} delay={i * 120} as="li" className="relative block">
-              <div className="flex flex-col gap-1 pb-14 pl-8 sm:flex-row sm:gap-0 sm:pl-0">
+              <div className="flex flex-col gap-1 pb-10 pl-8 sm:flex-row sm:gap-0 sm:pl-0">
                 <div className="sm:w-44 sm:shrink-0 sm:pr-8">
                   <span className="eyebrow">{job.period}</span>
                 </div>
