@@ -2,6 +2,9 @@
 
 A one-page portfolio for a front desk officer role. Next.js 16, TypeScript, Tailwind v4.
 
+**Live:** https://kisha-portfolio.vercel.app
+**Repo:** https://github.com/danrave1234/kisha-portfolio
+
 ## Running it
 
 ```bash
@@ -55,14 +58,21 @@ row disappears on its own.
 
 ## Deploying
 
-The easiest route is Vercel:
+The Vercel project is connected to this GitHub repo, so you don't run a deploy
+command. Pushing to `main` builds and publishes automatically:
 
 ```bash
-npx vercel
+git add -A
+git commit -m "Update experience section"
+git push
 ```
 
-Or push to GitHub and import the repo at vercel.com. Either gives you a URL you
-can put on your resume. Netlify and Cloudflare Pages work the same way.
+The live site updates a minute or two later. Pushing any other branch gives you
+a private preview URL instead, which is a safe way to check a change before it
+reaches the real site.
+
+If a build fails, the live site stays on the last working version — check the
+Vercel dashboard for the error.
 
 ## What's left
 
