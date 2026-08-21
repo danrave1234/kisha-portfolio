@@ -16,7 +16,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const description = `${profile.role} and Tourism Management graduate based in ${profile.location}. Airport credentialing experience with the Mactan-Cebu International Airport Authority and guest support at ASEAN Philippines 2026.`;
+const description = `${profile.role} based in ${profile.location}, open to roles in tourism, hospitality, events, and administration. Airport credentialing experience with the Mactan-Cebu International Airport Authority and guest support at ASEAN Philippines 2026.`;
 
 export const metadata: Metadata = {
   title: {

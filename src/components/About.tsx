@@ -8,14 +8,23 @@ export default function About() {
       id="about"
       className="mx-auto max-w-6xl scroll-mt-24 px-5 py-14 sm:px-8 sm:py-20 lg:px-12 lg:py-24"
     >
-      <SectionHeading index="01" title="A front desk is a standard, kept warm." />
+      <SectionHeading index="01" title={profile.headings.about} />
 
-      <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+      <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         <Reveal className="lg:sticky lg:top-32 lg:self-start">
-          <p className="eyebrow">Currently</p>
-          <p className="mt-3 font-display text-xl font-light leading-snug text-ink">
-            Open to front desk and guest relations roles in Cebu and abroad.
-          </p>
+          <p className="eyebrow">Open to</p>
+
+          <ul className="mt-4 divide-y divide-line border-y border-line">
+            {profile.openTo.map((item) => (
+              <li key={item.title} className="py-3.5">
+                <p className="text-[0.95rem] leading-snug text-ink">
+                  {item.title}
+                </p>
+                <p className="mt-1 text-sm text-muted">{item.note}</p>
+              </li>
+            ))}
+          </ul>
+
           <a
             href={`mailto:${profile.contact.email}`}
             className="draw-link mt-6 inline-block text-sm text-brass"

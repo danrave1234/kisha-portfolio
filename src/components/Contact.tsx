@@ -16,8 +16,7 @@ export default function Contact() {
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
           <Reveal>
             <p className="max-w-md font-display text-[clamp(1.4rem,4vw,2rem)] font-light leading-snug text-ink">
-              If you&rsquo;re hiring for a front desk, I&rsquo;d be glad to hear
-              about the role.
+              {profile.headings.contactLead}
             </p>
             <a
               href={`mailto:${email}`}

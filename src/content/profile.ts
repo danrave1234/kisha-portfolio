@@ -6,13 +6,13 @@
 export const profile = {
   name: "Kisha Mae B. Aluran",
   shortName: "Kisha Mae Aluran",
-  role: "Front Desk Officer",
+  role: "Tourism Management Graduate",
   field: "Tourism Management",
   location: "Cebu City, Philippines",
 
   // Shown under the name in the hero.
   tagline:
-    "Trained at the ID and Pass Control counter of Mactan-Cebu International Airport, where every credential is checked and every visitor is welcomed.",
+    "Tourism Management graduate with hands-on experience in airport credentialing and guest services at an international summit.",
 
   contact: {
     email: "kishamaealuran@gmail.com",
@@ -32,17 +32,52 @@ export const profile = {
     { value: "BS Tourism", label: "Cebu Technological University" },
   ],
 
+  /**
+   * The kinds of work you're open to. This is what keeps the site a general
+   * portfolio rather than an application for one job title — add, remove, or
+   * reorder freely, and put the role you most want first.
+   */
+  openTo: [
+    {
+      title: "Front desk and guest relations",
+      note: "Hotels, resorts, and reception",
+    },
+    {
+      title: "Tourism and travel operations",
+      note: "Coordination, bookings, and itineraries",
+    },
+    {
+      title: "Events and delegate services",
+      note: "Conferences, summits, and accreditation",
+    },
+    {
+      title: "Administrative and records support",
+      note: "Data entry, documentation, and compliance",
+    },
+  ],
+
+  // Section headings and intros, kept here so the copy stays editable.
+  headings: {
+    about: "The same standard, in two very different rooms.",
+    experienceLead:
+      "An airport credentialing counter and the floor of a regional summit — different rooms, the same requirement to get it right while someone is waiting.",
+    galleryLead: "Photographs from the counter and the event floor.",
+    contactLead:
+      "If you’re hiring in tourism, hospitality, events, or administration, I’d be glad to hear about the role.",
+  },
+
   about: [
-    "I'm a Tourism Management graduate from Cebu Technological University. For nine months I worked in the ID and Pass Control Division at the Mactan-Cebu International Airport Authority — the counter where every employee, contractor, and visitor is verified before they're cleared to go airside.",
-    "That role taught me what a front desk really is. It's a checkpoint and a welcome at the same time. The documents have to be right, the records have to be accurate, and the information has to stay confidential — all while the person in front of you feels looked after rather than processed.",
-    "More recently I assisted delegates, ministers, and guests at ASEAN Philippines 2026. I'm now looking for a front desk role where both halves of that job matter.",
+    "I’m a Tourism Management graduate from Cebu Technological University. My training so far has happened in two very different rooms: the credentialing counter of an international airport, and the floor of a regional summit.",
+    "At the Mactan-Cebu International Airport Authority I spent nine months in the ID and Pass Control Division, verifying documents and keeping records for the employees, contractors, and visitors cleared to go airside. A small error there has real consequences, so accuracy and confidentiality were never optional.",
+    "At ASEAN Philippines 2026 I assisted delegates, ministers, and guests — the same care, but with people who need an answer immediately and cannot be kept waiting.",
+    "Both taught me the same thing: good service is a standard you keep, not a manner you put on. I’m open to work across tourism, hospitality, events, and administration.",
   ],
 
   experience: [
     {
       // TODO: confirm your official title, the organisation that hired you, and the dates.
       period: "2026",
-      title: "Front Desk / Guest Services",
+      title: "Guest and Delegate Services",
       org: "ASEAN Philippines 2026",
       place: "Philippines",
       summary:
@@ -84,7 +119,7 @@ export const profile = {
 
   skillGroups: [
     {
-      title: "Guest and client handling",
+      title: "Guest and client service",
       items: [
         "Customer service",
         "Front desk reception",

@@ -47,7 +47,7 @@ export default function Gallery() {
       <SectionHeading
         index="03"
         title="On the job"
-        lead="Photographs from the counter and the reception desk."
+        lead={profile.headings.galleryLead}
       />
 
       <div className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">

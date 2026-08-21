@@ -12,7 +12,7 @@ export default function Experience() {
         <SectionHeading
           index="02"
           title="Experience"
-          lead="Where the training actually happened — a credentialing counter inside an international airport, and a reception desk at a regional summit."
+          lead={profile.headings.experienceLead}
         />
 
         {/* The route line: a thin path with a stop at each role. */}
