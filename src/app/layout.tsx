@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fraunces, Inter } from "next/font/google";
 import { profile } from "@/content/profile";
 import "./globals.css";
@@ -16,21 +16,57 @@ const inter = Inter({
   display: "swap",
 });
 
+const title = `${profile.shortName} — ${profile.role}`;
+
 const description = `${profile.role} based in ${profile.location}, open to roles in tourism, hospitality, events, and administration. Airport credentialing experience with the Mactan-Cebu International Airport Authority and guest support at ASEAN Philippines 2026.`;
 
+/**
+ * icon.png, apple-icon.png, and opengraph-image.png sit beside this file and
+ * are picked up automatically by Next's file conventions — they don't need to
+ * be listed here. Regenerate them with scripts/build-brand-assets.mjs.
+ */
 export const metadata: Metadata = {
+  metadataBase: new URL(profile.siteUrl),
   title: {
-    default: `${profile.shortName} — ${profile.role}`,
+    default: title,
     template: `%s — ${profile.shortName}`,
   },
   description,
+  keywords: [...profile.keywords],
+  authors: [{ name: profile.name, url: profile.siteUrl }],
+  creator: profile.name,
+  applicationName: `${profile.shortName} — Portfolio`,
+  alternates: { canonical: "/" },
   openGraph: {
-    title: `${profile.shortName} — ${profile.role}`,
-    description,
     type: "profile",
+    url: profile.siteUrl,
+    siteName: `${profile.shortName} — Portfolio`,
+    title,
+    description,
     locale: "en_PH",
   },
-  robots: { index: true, follow: true },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  category: "portfolio",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#faf7f2",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
@@ -38,7 +74,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
-      lang="en"
+      lang="en-PH"
       // The inline script below stamps data-intro on this element before
       // React hydrates, which React would otherwise report as a mismatch.
       suppressHydrationWarning

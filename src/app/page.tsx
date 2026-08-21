@@ -7,10 +7,12 @@ import Hero from "@/components/Hero";
 import Intro from "@/components/Intro";
 import Nav from "@/components/Nav";
 import Skills from "@/components/Skills";
+import StructuredData from "@/components/StructuredData";
 
 export default function Home() {
   return (
     <>
+      <StructuredData />
       <Intro />
       <Nav />
       <main>

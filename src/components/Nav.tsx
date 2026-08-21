@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { profile } from "@/content/profile";
 
@@ -57,9 +58,19 @@ export default function Nav() {
           <a
             href="#top"
             onClick={() => setOpen(false)}
-            className="font-display text-base font-normal tracking-tight text-ink sm:text-lg"
+            className="flex items-center gap-2.5"
           >
-            {profile.shortName}
+            <Image
+              src="/logo.png"
+              alt=""
+              width={64}
+              height={64}
+              priority
+              className="h-7 w-7 sm:h-8 sm:w-8"
+            />
+            <span className="font-display text-base font-normal tracking-tight text-ink sm:text-lg">
+              {profile.shortName}
+            </span>
           </a>
 
           <ul className="hidden items-center gap-8 md:flex">

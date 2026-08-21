@@ -7,6 +7,10 @@ export const profile = {
   name: "Kisha Mae B. Aluran",
   shortName: "Kisha Mae Aluran",
   role: "Tourism Management Graduate",
+
+  // Used for canonical URLs, the sitemap, and link previews. No trailing slash.
+  siteUrl: "https://kisha-portfolio.vercel.app",
+
   field: "Tourism Management",
   location: "Cebu City, Philippines",
 
@@ -54,6 +58,21 @@ export const profile = {
       title: "Administrative and records support",
       note: "Data entry, documentation, and compliance",
     },
+  ],
+
+  // Search keywords. Keep these to things the page genuinely evidences.
+  keywords: [
+    "Kisha Mae Aluran",
+    "Tourism Management graduate",
+    "front desk officer Cebu",
+    "guest relations Cebu",
+    "hospitality Philippines",
+    "tourism jobs Cebu",
+    "events and delegate services",
+    "administrative support Cebu",
+    "Mactan-Cebu International Airport Authority",
+    "ASEAN Philippines 2026",
+    "Cebu Technological University",
   ],
 
   // Section headings and intros, kept here so the copy stays editable.
@@ -178,6 +197,12 @@ export const profile = {
       src: "/images/asean-accreditation.jpg",
       alt: "In business attire with event accreditation at ASEAN Philippines 2026",
       caption: "Accredited staff, ASEAN Philippines 2026",
+      portrait: true,
+    },
+    {
+      src: "/images/asean-pavilion.jpg",
+      alt: "The ASEAN Philippines 2026 pavilion with its reception desk and lounge",
+      caption: "Pavilion and reception, ASEAN Philippines 2026",
       portrait: true,
     },
 
